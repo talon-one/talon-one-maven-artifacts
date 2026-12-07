@@ -13,7 +13,7 @@ Add the following to your `pom.xml`:
 <dependency>
   <groupId>one.talon</groupId>
   <artifactId>talon-one-client</artifactId>
-  <version>26.24.0</version>
+  <version>96.96.96</version>
   <scope>compile</scope>
 </dependency>
 ```
