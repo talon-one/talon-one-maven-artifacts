@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Dec 09 11:03:00 UTC 2026
+talon-one-client-90.90.90-javadoc.jar>=
+talon-one-client-90.90.90-sources.jar>=
+talon-one-client-90.90.90-tests.jar>=
+talon-one-client-90.90.90.jar>=
+talon-one-client-90.90.90.pom>=
