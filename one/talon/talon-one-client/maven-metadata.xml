@@ -3,10 +3,10 @@
   <groupId>one.talon</groupId>
   <artifactId>talon-one-client</artifactId>
   <versioning>
-    <release>26.25.0</release>
+    <release>26.25.01</release>
     <versions>
-      <version>26.25.0</version>
+      <version>26.25.01</version>
     </versions>
-    <lastUpdated>20261209101705</lastUpdated>
+    <lastUpdated>20261217095550</lastUpdated>
   </versioning>
 </metadata>
